@@ -1,5 +1,5 @@
-import { CURRENCY } from '../../shared/catalog';
-import type { ValidatedOrder } from './validation';
+import { CURRENCY } from '../../shared/catalog.js';
+import type { ValidatedOrder } from './validation.js';
 
 function money(value: number | null): string {
   if (value === null) return 'Price on request';

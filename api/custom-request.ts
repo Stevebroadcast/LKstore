@@ -6,18 +6,18 @@ import {
   readJsonBody,
   type ApiRequest,
   type ApiResponse,
-} from './_lib/http';
-import { checkRateLimit, findDuplicate, rememberOrder } from './_lib/rateLimit';
+} from './_lib/http.js';
+import { checkRateLimit, findDuplicate, rememberOrder } from './_lib/rateLimit.js';
 import {
   sendTelegramMessage,
   TelegramConfigError,
   TelegramDeliveryError,
-} from './_lib/telegram';
-import { createOrderReference } from './_lib/reference';
+} from './_lib/telegram.js';
+import { createOrderReference } from './_lib/reference.js';
 import {
   formatCustomRequestMessage,
   validateCustomRequest,
-} from './_lib/custom';
+} from './_lib/custom.js';
 
 const MAX_BODY_BYTES = 4_000;
 

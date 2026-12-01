@@ -27,7 +27,7 @@ function loadEnvFile(file: string): void {
 
 loadEnvFile(resolve(process.cwd(), '.env.local'));
 
-const { default: handler } = await import('../api/order');
+const { default: handler } = await import('../api/order.js');
 
 interface Captured {
   status?: number;

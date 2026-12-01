@@ -12,13 +12,13 @@ import {
   type CustomColor,
   type CustomSize,
   type CustomStyle,
-} from '../../shared/custom';
+} from '../../shared/custom.js';
 import {
   hasControlChars,
   normalizeName,
   normalizeNotes,
   normalizePhone,
-} from './validation';
+} from './validation.js';
 
 export interface CustomRequest {
   name: string;

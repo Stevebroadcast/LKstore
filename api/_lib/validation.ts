@@ -3,8 +3,8 @@ import {
   DELIVERY_FEE,
   MAX_LINE_ITEMS,
   MAX_QUANTITY_PER_ITEM,
-} from '../../shared/catalog';
-import { GOVERNORATES } from '../../shared/governorates';
+} from '../../shared/catalog.js';
+import { GOVERNORATES } from '../../shared/governorates.js';
 
 export interface OrderCustomer {
   name: string;
