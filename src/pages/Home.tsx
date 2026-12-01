@@ -119,11 +119,11 @@ export default function Home() {
             transition={{ duration: 0.8, delay: 0.15 }}
             className="aspect-[4/3] overflow-hidden bg-forest-950 lg:aspect-auto lg:h-[480px]"
           >
-            <div className="flex h-full w-full items-center justify-center">
-              <p className="max-w-xs text-center text-xs uppercase tracking-[0.25em] text-forest-100/60">
-                {t('home.hero.caption')}
-              </p>
-            </div>
+            <img
+              src="/lk-store-emerald-silk-logo.png"
+              alt="LK Store logo"
+              className="h-full w-full object-cover object-center"
+            />
           </motion.div>
         </div>
       </section>
