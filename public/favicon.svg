@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="LK Store">
+  <rect width="64" height="64" rx="12" fill="#123B2A"/>
+  <g fill="#FFFFFF" transform="translate(-24.1 -16.94) scale(0.1433)">
+    <path d="M231 228 H291 V403 H380 V455 H231 Z"/>
+    <path d="M466 228 H539 L436 333 L552 455 H479 L362 333 Z"/>
+  </g>
+</svg>
