@@ -33,7 +33,7 @@ function readStoredLang(): Locale {
   } catch {
     // ignore storage errors
   }
-  return 'en';
+  return 'ar';
 }
 
 function translate(lang: Locale, key: string, vars?: Record<string, string | number>): string {
