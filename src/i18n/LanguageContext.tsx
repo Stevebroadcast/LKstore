@@ -11,6 +11,7 @@ import type { Locale } from '@/types';
 import { translations } from '@/i18n/translations';
 
 const LANG_KEY = 'lkstore-language';
+const LANG_DEFAULT_MIGRATION_KEY = 'lkstore-language-ar-default-v1';
 
 interface LanguageContextValue {
   lang: Locale;
@@ -29,6 +30,13 @@ function isLocale(value: string | null): value is Locale {
 function readStoredLang(): Locale {
   try {
     const stored = localStorage.getItem(LANG_KEY);
+    if (localStorage.getItem(LANG_DEFAULT_MIGRATION_KEY) !== 'true') {
+      localStorage.setItem(LANG_DEFAULT_MIGRATION_KEY, 'true');
+      if (stored === 'en') {
+        localStorage.setItem(LANG_KEY, 'ar');
+        return 'ar';
+      }
+    }
     if (isLocale(stored)) return stored;
   } catch {
     // ignore storage errors
